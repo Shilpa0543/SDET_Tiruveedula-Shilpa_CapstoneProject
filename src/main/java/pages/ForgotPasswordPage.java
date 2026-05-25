@@ -1,24 +1,19 @@
 package pages;
-
 import org.openqa.selenium.By;
 import base.BaseClass;
-
 public class ForgotPasswordPage extends BaseClass {
     // Locators
     private By resetTitle = By.xpath("//h6[contains(@class, 'orangehrm-forgot-password-title')]");
     private By usernameInput = By.name("username");
     private By resetButton = By.xpath("//button[@type='submit']");
     private By cancelButton = By.xpath("//button[contains(@class, 'orangehrm-forgot-password-button--cancel')]");
-
     // Actions
     public String getPageTitle() {
         return getText(resetTitle);
     }
-
     public void enterUsername(String username) {
         type(usernameInput, username);
     }
-
     public void clickResetPassword() {
         try {
             org.openqa.selenium.JavascriptExecutor js = (org.openqa.selenium.JavascriptExecutor) driver;
@@ -40,20 +35,16 @@ public class ForgotPasswordPage extends BaseClass {
         }
         click(resetButton);
     }
-
-    public void clickCancel() {
+   public void clickCancel() {
         click(cancelButton);
     }
-
-    public String getSuccessMessage() {
+   public String getSuccessMessage() {
         return getText(resetTitle);
     }
-
-    public boolean isUsernameFieldDisplayed() {
+   public boolean isUsernameFieldDisplayed() {
         return isDisplayed(usernameInput);
     }
-
-    public String getUsernameRequiredError() {
+   public String getUsernameRequiredError() {
         return getText(By.xpath("//span[contains(@class, 'oxd-input-group__message')]"));
     }
 }

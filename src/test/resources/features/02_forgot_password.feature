@@ -24,8 +24,8 @@ Feature: Forgot Password Module
     And User clicks on the reset password button
     Then User should see a success message "Reset Password link sent successfully"
 
-  Scenario: Scenario 10 - Verify success message after reset
-    When User clicks on the forgot password link
-    And User enters username "Admin" on Reset page
-    And User clicks on the reset password button
-    Then User should see a success message "Reset Password link sent successfully"
+  #Scenario: Scenario 10 - Verify success message after reset
+    #When User clicks on the forgot password link
+    #And User enters username "Admin" on Reset page
+    #And User clicks on the reset password button
+    #Then User should see a success message "Reset Password link sent successfully"

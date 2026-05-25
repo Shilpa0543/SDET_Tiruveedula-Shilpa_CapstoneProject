@@ -1,14 +1,11 @@
 package base;
-
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.util.Properties;
-
 public class ConfigLoader {
     private Properties properties;
     private static ConfigLoader configLoader;
-
     private ConfigLoader() {
         properties = new Properties();
         try {
@@ -27,7 +24,6 @@ public class ConfigLoader {
             System.err.println("Error loading config.properties: " + e.getMessage());
         }
     }
-
     public static ConfigLoader getInstance() {
         if (configLoader == null) {
             synchronized (ConfigLoader.class) {
@@ -38,7 +34,6 @@ public class ConfigLoader {
         }
         return configLoader;
     }
-
     public String getProperty(String key) {
         String systemProperty = System.getProperty(key);
         if (systemProperty != null && !systemProperty.isEmpty()) {
@@ -46,28 +41,22 @@ public class ConfigLoader {
         }
         return properties.getProperty(key);
     }
-
     public String getBrowser() {
         return getProperty("browser");
     }
-
     public String getUrl() {
         return getProperty("url");
     }
-
     public String getUsername() {
         return getProperty("username");
     }
-
     public String getPassword() {
         return getProperty("password");
     }
-
     public int getTimeout() {
         String timeout = getProperty("timeout");
         return timeout != null ? Integer.parseInt(timeout) : 10;
     }
-
     public boolean isHeadless() {
         String headless = getProperty("headless");
         return headless != null && Boolean.parseBoolean(headless);

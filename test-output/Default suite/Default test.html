@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>6/19/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>22/2/0</td>
 </tr><tr>
-<td>Started on:</td><td>Mon May 25 15:04:33 IST 2026</td>
+<td>Started on:</td><td>Mon May 25 21:11:27 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>1959 seconds (1959214 ms)</td>
+<tr><td>Total time:</td><td>966 seconds (966027 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,72 +76,16 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 7 - Verify forgot password link navigation", "Forgot Password Module"</td>
-<td><div><pre>java.lang.AssertionError: Username field not displayed on Reset page. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.ForgotPasswordSteps.user_should_see_username_input_field(ForgotPasswordSteps.java:26)
-	at ✽.User should see username input field on Reset page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/02_forgot_password.feature:13)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1002400446", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1002400446'><pre>java.lang.AssertionError: Username field not displayed on Reset page. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.ForgotPasswordSteps.user_should_see_username_input_field(ForgotPasswordSteps.java:26)
-	at ✽.User should see username input field on Reset page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/02_forgot_password.feature:13)
-</pre></div></td>
-<td>113</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 10 - Verify success message after reset", "Forgot Password Module"</td>
-<td><div><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/02_forgot_password.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1382717704", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1382717704'><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/02_forgot_password.feature:8)
-</pre></div></td>
-<td>17</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 18 - Edit employee details", "PIM Module - Employee Management"</td>
-<td><div><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
-	at base.BaseClass.type(BaseClass.java:30)
-	at pages.PIMPage.searchEmployeeById(PIMPage.java:78)
-	at pages.PIMPage.editEmployeeNickName(PIMPage.java:91)
-	at stepdefinitions.PIMSteps.user_edits_employee_nickname(PIMSteps.java:73)
-	at ✽.User edits employee nickname to &quot;Cutiee&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:22)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1349536242", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1349536242'><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
-	at base.BaseClass.type(BaseClass.java:30)
-	at pages.PIMPage.searchEmployeeById(PIMPage.java:78)
-	at pages.PIMPage.editEmployeeNickName(PIMPage.java:91)
-	at stepdefinitions.PIMSteps.user_edits_employee_nickname(PIMSteps.java:73)
-	at ✽.User edits employee nickname to &quot;Cutiee&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:22)
-</pre></div></td>
-<td>28</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 16 - Add a new employee", "PIM Module - Employee Management"</td>
-<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button data-v-10d463b7=&quot;&quot; data-v-304890b0=&quot;&quot; type=&quot;submit&quot; class=&quot;oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space&quot;&gt;...&lt;/button&gt; is not clickable at point (1147, 497). Other element would receive the click: &lt;div data-v-d5bfe35b=&quot;&quot; class=&quot;oxd-form-loader&quot;&gt;...&lt;/div&gt;
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a data-v-84c8a174=&quot;&quot; class=&quot;orangehrm-tabs-item --active&quot; href=&quot;/web/index.php/pim/viewPersonalDetails/empNumber/356&quot;&gt;...&lt;/a&gt; is not clickable at point (414, 53). Other element would receive the click: &lt;div data-v-c286b6e5=&quot;&quot; class=&quot;oxd-topbar-header-title&quot;&gt;...&lt;/div&gt;
   (Session info: chrome=148.0.7778.179)
 Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [b065bb13a7fb1cde79acbc8c54d1bfd7, clickElement {id=f.A0ADA53ECDD02FA15615B63409A47218.d.F28054CE302A6BA0E9A1900FCD5F1480.e.242}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53364}, goog:processID: 17044, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53364/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (b065bb13a7fb1cde79acbc8c54d1bfd7)] -&gt; xpath: //button[@type=&apos;submit&apos;]]
-Session ID: b065bb13a7fb1cde79acbc8c54d1bfd7
+Command: [f9beeb44d595457cf607c5ac81d0684f, clickElement {id=f.DFC068D63ADE24EAC099E277EC5C8E4A.d.85D5726D853ECB255478638EC67C6A07.e.199}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56808}, goog:processID: 3828, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56808/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f9beeb44d595457cf607c5ac81d0684f)] -&gt; xpath: //a[text()=&apos;Personal Details&apos;]]
+Session ID: f9beeb44d595457cf607c5ac81d0684f
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -154,20 +98,20 @@ Session ID: b065bb13a7fb1cde79acbc8c54d1bfd7
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
 	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
 	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-	at base.BaseClass.click(BaseClass.java:20)
-	at pages.PIMPage.addEmployee(PIMPage.java:70)
-	at stepdefinitions.PIMSteps.user_saves_new_employee_record(PIMSteps.java:50)
-	at ✽.User saves the new employee record(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:14)
-</pre></div><a href='#' onClick='toggleBox("stack-trace2096860824", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace2096860824'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button data-v-10d463b7=&quot;&quot; data-v-304890b0=&quot;&quot; type=&quot;submit&quot; class=&quot;oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space&quot;&gt;...&lt;/button&gt; is not clickable at point (1147, 497). Other element would receive the click: &lt;div data-v-d5bfe35b=&quot;&quot; class=&quot;oxd-form-loader&quot;&gt;...&lt;/div&gt;
+	at base.BaseClass.click(BaseClass.java:16)
+	at pages.PIMPage.clickPersonalDetails(PIMPage.java:123)
+	at stepdefinitions.PIMSteps.employee_nickname_should_be_updated(PIMSteps.java:63)
+	at ✽.Employee nickname should be updated to &quot;Cutiee&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:23)
+</pre></div><a href='#' onClick='toggleBox("stack-trace965674262", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace965674262'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a data-v-84c8a174=&quot;&quot; class=&quot;orangehrm-tabs-item --active&quot; href=&quot;/web/index.php/pim/viewPersonalDetails/empNumber/356&quot;&gt;...&lt;/a&gt; is not clickable at point (414, 53). Other element would receive the click: &lt;div data-v-c286b6e5=&quot;&quot; class=&quot;oxd-topbar-header-title&quot;&gt;...&lt;/div&gt;
   (Session info: chrome=148.0.7778.179)
 Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [b065bb13a7fb1cde79acbc8c54d1bfd7, clickElement {id=f.A0ADA53ECDD02FA15615B63409A47218.d.F28054CE302A6BA0E9A1900FCD5F1480.e.242}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53364}, goog:processID: 17044, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53364/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (b065bb13a7fb1cde79acbc8c54d1bfd7)] -&gt; xpath: //button[@type=&apos;submit&apos;]]
-Session ID: b065bb13a7fb1cde79acbc8c54d1bfd7
+Command: [f9beeb44d595457cf607c5ac81d0684f, clickElement {id=f.DFC068D63ADE24EAC099E277EC5C8E4A.d.85D5726D853ECB255478638EC67C6A07.e.199}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56808}, goog:processID: 3828, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56808/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f9beeb44d595457cf607c5ac81d0684f)] -&gt; xpath: //a[text()=&apos;Personal Details&apos;]]
+Session ID: f9beeb44d595457cf607c5ac81d0684f
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -180,488 +124,66 @@ Session ID: b065bb13a7fb1cde79acbc8c54d1bfd7
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
 	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
 	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-	at base.BaseClass.click(BaseClass.java:20)
-	at pages.PIMPage.addEmployee(PIMPage.java:70)
-	at stepdefinitions.PIMSteps.user_saves_new_employee_record(PIMSteps.java:50)
-	at ✽.User saves the new employee record(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:14)
+	at base.BaseClass.click(BaseClass.java:16)
+	at pages.PIMPage.clickPersonalDetails(PIMPage.java:123)
+	at stepdefinitions.PIMSteps.employee_nickname_should_be_updated(PIMSteps.java:63)
+	at ✽.Employee nickname should be updated to &quot;Cutiee&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:23)
 </pre></div></td>
-<td>44</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 5 - Verify all UI elements on Login page", "Login Module"</td>
-<td><div><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/01_login.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace465621833", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace465621833'><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/01_login.feature:8)
-</pre></div></td>
-<td>119</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 2 - Login with invalid username", "Login Module"</td>
-<td><div><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/01_login.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace572370257", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace572370257'><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/01_login.feature:8)
-</pre></div></td>
-<td>387</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 20 - Delete employee record", "PIM Module - Employee Management"</td>
-<td><div><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
-	at base.BaseClass.type(BaseClass.java:30)
-	at pages.PIMPage.searchEmployeeById(PIMPage.java:78)
-	at pages.PIMPage.deleteEmployee(PIMPage.java:110)
-	at stepdefinitions.PIMSteps.user_deletes_employee_with_captured_id(PIMSteps.java:84)
-	at ✽.User deletes the employee with captured ID(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:31)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1732945446", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1732945446'><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
-	at base.BaseClass.type(BaseClass.java:30)
-	at pages.PIMPage.searchEmployeeById(PIMPage.java:78)
-	at pages.PIMPage.deleteEmployee(PIMPage.java:110)
-	at stepdefinitions.PIMSteps.user_deletes_employee_with_captured_id(PIMSteps.java:84)
-	at ✽.User deletes the employee with captured ID(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:31)
-</pre></div></td>
-<td>15</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 9 - Reset password with invalid username", "Forgot Password Module"</td>
-<td><div><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/02_forgot_password.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1137210118", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1137210118'><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/02_forgot_password.feature:8)
-</pre></div></td>
-<td>72</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 1 - Login with valid username and password", "Login Module"</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
-Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [8de3203de205b1e0ac679d8eb2119723, get {url=https://opensource-demo.orangehrmlive.com/}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54728}, goog:processID: 3520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54728/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 8de3203de205b1e0ac679d8eb2119723
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:403)
-	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
-	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:359)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:187)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
-	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:301)
-	at hooks.Hooks.setUp(Hooks.java:20)
-Caused by: java.util.concurrent.TimeoutException
-	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
-	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:386)
-	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
-	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:359)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:187)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
-	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:301)
-	at hooks.Hooks.setUp(Hooks.java:20)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
-	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
-	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
-	at io.cucumber.java.JavaHookDefinition.execute(JavaHookDefinition.java:64)
-	at io.cucumber.core.runner.CoreHookDefinition.execute(CoreHookDefinition.java:46)
-	at io.cucumber.core.runner.HookDefinitionMatch.runStep(HookDefinitionMatch.java:21)
-	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
-	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
-	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
-	at io.cucumber.core.runner.TestCase.run(TestCase.java:78)
-	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
-	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132)
-	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
-	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
-	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
-	at io.cucumber.testng.TestNGCucumberRunner.runScenario(TestNGCucumberRunner.java:129)
-	at io.cucumber.testng.AbstractTestNGCucumberTests.runScenario(AbstractTestNGCucumberTests.java:35)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-	at org.testng.TestRunner.privateRun(TestRunner.java:819)
-	at org.testng.TestRunner.run(TestRunner.java:619)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-	at org.testng.TestNG.runSuites(TestNG.java:1134)
-	at org.testng.TestNG.run(TestNG.java:1101)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1487287849", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1487287849'><pre>org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
-Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [8de3203de205b1e0ac679d8eb2119723, get {url=https://opensource-demo.orangehrmlive.com/}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54728}, goog:processID: 3520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54728/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 8de3203de205b1e0ac679d8eb2119723
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:403)
-	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
-	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:359)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:187)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
-	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:301)
-	at hooks.Hooks.setUp(Hooks.java:20)
-Caused by: java.util.concurrent.TimeoutException
-	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
-	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:386)
-	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
-	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
-	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:359)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:187)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
-	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:301)
-	at hooks.Hooks.setUp(Hooks.java:20)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
-	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
-	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
-	at io.cucumber.java.JavaHookDefinition.execute(JavaHookDefinition.java:64)
-	at io.cucumber.core.runner.CoreHookDefinition.execute(CoreHookDefinition.java:46)
-	at io.cucumber.core.runner.HookDefinitionMatch.runStep(HookDefinitionMatch.java:21)
-	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
-	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
-	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
-	at io.cucumber.core.runner.TestCase.run(TestCase.java:78)
-	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
-	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132)
-	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
-	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
-	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
-	at io.cucumber.testng.TestNGCucumberRunner.runScenario(TestNGCucumberRunner.java:129)
-	at io.cucumber.testng.AbstractTestNGCucumberTests.runScenario(AbstractTestNGCucumberTests.java:35)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-	at org.testng.TestRunner.privateRun(TestRunner.java:819)
-	at org.testng.TestRunner.run(TestRunner.java:619)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-	at org.testng.TestNG.runSuites(TestNG.java:1134)
-	at org.testng.TestNG.run(TestNG.java:1101)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>196</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 15 - Delete an existing user", "Admin Module - User Management"</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //div[@class=&apos;oxd-table-card&apos;][.//div[text()=&apos;Shilpa123a630e&apos;]]//button[.//i[contains(@class, &apos;bi-trash&apos;)]] (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61564}, goog:processID: 11324, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61564/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f1587a7c0872cd6244e6ea9187b5ce73
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at utils.WaitUtils.waitForClickable(WaitUtils.java:48)
-	at base.BaseClass.click(BaseClass.java:20)
-	at pages.AdminPage.deleteUser(AdminPage.java:100)
-	at stepdefinitions.AdminSteps.user_deletes_username(AdminSteps.java:79)
-	at ✽.User deletes username &quot;Shilpa123&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/03_admin.feature:33)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1983472905", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1983472905'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //div[@class=&apos;oxd-table-card&apos;][.//div[text()=&apos;Shilpa123a630e&apos;]]//button[.//i[contains(@class, &apos;bi-trash&apos;)]] (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61564}, goog:processID: 11324, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61564/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f1587a7c0872cd6244e6ea9187b5ce73
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at utils.WaitUtils.waitForClickable(WaitUtils.java:48)
-	at base.BaseClass.click(BaseClass.java:20)
-	at pages.AdminPage.deleteUser(AdminPage.java:100)
-	at stepdefinitions.AdminSteps.user_deletes_username(AdminSteps.java:79)
-	at ✽.User deletes username &quot;Shilpa123&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/03_admin.feature:33)
-</pre></div></td>
-<td>63</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 13 - Add a new user with valid details", "Admin Module - User Management"</td>
-<td><div><pre>java.lang.AssertionError: Search result username mismatch. expected [Shilpa123a630e] but found [Admin]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
-	at org.testng.Assert.assertEquals(Assert.java:132)
-	at org.testng.Assert.assertEquals(Assert.java:656)
-	at stepdefinitions.AdminSteps.user_should_find_user_in_search_results(AdminSteps.java:64)
-	at ✽.User should find &quot;Shilpa123&quot; in search results(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/03_admin.feature:23)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1798165471", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1798165471'><pre>java.lang.AssertionError: Search result username mismatch. expected [Shilpa123a630e] but found [Admin]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
-	at org.testng.Assert.assertEquals(Assert.java:132)
-	at org.testng.Assert.assertEquals(Assert.java:656)
-	at stepdefinitions.AdminSteps.user_should_find_user_in_search_results(AdminSteps.java:64)
-	at ✽.User should find &quot;Shilpa123&quot; in search results(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/03_admin.feature:23)
-</pre></div></td>
-<td>109</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 3 - Login with invalid password", "Login Module"</td>
-<td><div><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/01_login.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace213683471", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace213683471'><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/01_login.feature:8)
-</pre></div></td>
-<td>118</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 6 - Verify error message for invalid login", "Login Module"</td>
-<td><div><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/01_login.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace271341439", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace271341439'><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/01_login.feature:8)
-</pre></div></td>
-<td>117</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 4 - Login with blank credentials", "Login Module"</td>
-<td><div><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/01_login.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace835631769", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace835631769'><pre>java.lang.AssertionError: Login page username field is not visible. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at stepdefinitions.LoginSteps.user_is_on_login_page(LoginSteps.java:18)
-	at ✽.User is on the OrangeHRM login page(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/01_login.feature:8)
-</pre></div></td>
-<td>104</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 12 - Search user by username", "Admin Module - User Management"</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.name: username (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62993}, goog:processID: 16008, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62993/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 13ae5478e4f63600cbc9030042cdb2d1
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at utils.WaitUtils.waitForVisibility(WaitUtils.java:34)
-	at base.BaseClass.type(BaseClass.java:28)
-	at pages.LoginPage.enterUsername(LoginPage.java:18)
-	at pages.LoginPage.login(LoginPage.java:30)
-	at stepdefinitions.AdminSteps.user_is_logged_in_as_with_password(AdminSteps.java:21)
-	at ✽.User is logged in as &quot;Admin&quot; with password &quot;admin123&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/03_admin.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace118566118", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace118566118'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.name: username (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62993}, goog:processID: 16008, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62993/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 13ae5478e4f63600cbc9030042cdb2d1
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at utils.WaitUtils.waitForVisibility(WaitUtils.java:34)
-	at base.BaseClass.type(BaseClass.java:28)
-	at pages.LoginPage.enterUsername(LoginPage.java:18)
-	at pages.LoginPage.login(LoginPage.java:30)
-	at stepdefinitions.AdminSteps.user_is_logged_in_as_with_password(AdminSteps.java:21)
-	at ✽.User is logged in as &quot;Admin&quot; with password &quot;admin123&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/03_admin.feature:8)
-</pre></div></td>
-<td>62</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 17 - Search employee by ID", "PIM Module - Employee Management"</td>
-<td><div><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
-	at base.BaseClass.type(BaseClass.java:30)
-	at pages.PIMPage.searchEmployeeById(PIMPage.java:78)
-	at stepdefinitions.PIMSteps.user_searches_by_captured_id(PIMSteps.java:62)
-	at ✽.User searches for employee by captured ID(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:18)
-</pre></div><a href='#' onClick='toggleBox("stack-trace457218681", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace457218681'><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
-	at base.BaseClass.type(BaseClass.java:30)
-	at pages.PIMPage.searchEmployeeById(PIMPage.java:78)
-	at stepdefinitions.PIMSteps.user_searches_by_captured_id(PIMSteps.java:62)
-	at ✽.User searches for employee by captured ID(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:18)
-</pre></div></td>
-<td>41</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 11 - Verify Admin page access after login", "Admin Module - User Management"</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.name: username (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58834}, goog:processID: 9400, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58834/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 43857fc47099eb863a7a11dc4146d752
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at utils.WaitUtils.waitForVisibility(WaitUtils.java:34)
-	at base.BaseClass.type(BaseClass.java:28)
-	at pages.LoginPage.enterUsername(LoginPage.java:18)
-	at pages.LoginPage.login(LoginPage.java:30)
-	at stepdefinitions.AdminSteps.user_is_logged_in_as_with_password(AdminSteps.java:21)
-	at ✽.User is logged in as &quot;Admin&quot; with password &quot;admin123&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/03_admin.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace786970485", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace786970485'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.name: username (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58834}, goog:processID: 9400, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58834/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 43857fc47099eb863a7a11dc4146d752
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at utils.WaitUtils.waitForVisibility(WaitUtils.java:34)
-	at base.BaseClass.type(BaseClass.java:28)
-	at pages.LoginPage.enterUsername(LoginPage.java:18)
-	at pages.LoginPage.login(LoginPage.java:30)
-	at stepdefinitions.AdminSteps.user_is_logged_in_as_with_password(AdminSteps.java:21)
-	at ✽.User is logged in as &quot;Admin&quot; with password &quot;admin123&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/03_admin.feature:8)
-</pre></div></td>
-<td>58</td>
+<td>22</td>
 <td>runners.TestRunner@70325e14</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 19 - Upload employee profile picture", "PIM Module - Employee Management"</td>
-<td><div><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
-	at base.BaseClass.type(BaseClass.java:30)
-	at pages.PIMPage.searchEmployeeById(PIMPage.java:78)
-	at pages.PIMPage.clickEditForEmployee(PIMPage.java:129)
-	at stepdefinitions.PIMSteps.user_clicks_profile_picture_to_edit(PIMSteps.java:94)
-	at ✽.User clicks on the employee profile picture to edit(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:26)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1477964234", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1477964234'><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
-	at base.BaseClass.type(BaseClass.java:30)
-	at pages.PIMPage.searchEmployeeById(PIMPage.java:78)
-	at pages.PIMPage.clickEditForEmployee(PIMPage.java:129)
-	at stepdefinitions.PIMSteps.user_clicks_profile_picture_to_edit(PIMSteps.java:94)
-	at ✽.User clicks on the employee profile picture to edit(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:26)
-</pre></div></td>
-<td>16</td>
-<td>runners.TestRunner@70325e14</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 14 - Edit existing user details", "Admin Module - User Management"</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //div[@class=&apos;oxd-table-card&apos;][.//div[text()=&apos;Shilpa123a630e&apos;]]//button[.//i[contains(@class, &apos;bi-pencil-fill&apos;)]] (tried for 15 second(s) with 500 milliseconds interval)
+<td><div><pre>org.openqa.selenium.InvalidArgumentException: invalid argument: File not found : C:\Users\SHILPA1921\eclipse-workspace\OrangeHRM-Automation4\src\test\resources\test-image.jpg
+  (Session info: chrome=148.0.7778.179)
 Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63156}, goog:processID: 12332, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63156/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: ed6faa112d2c42c328eadd4277092af8
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at utils.WaitUtils.waitForClickable(WaitUtils.java:48)
-	at base.BaseClass.click(BaseClass.java:20)
-	at pages.AdminPage.clickEditUser(AdminPage.java:83)
-	at stepdefinitions.AdminSteps.user_clicks_edit_for_username(AdminSteps.java:69)
-	at ✽.User clicks edit for username &quot;Shilpa123&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/03_admin.feature:26)
-</pre></div><a href='#' onClick='toggleBox("stack-trace367130878", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace367130878'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //div[@class=&apos;oxd-table-card&apos;][.//div[text()=&apos;Shilpa123a630e&apos;]]//button[.//i[contains(@class, &apos;bi-pencil-fill&apos;)]] (tried for 15 second(s) with 500 milliseconds interval)
+Command: [0bf4bb23ccfc19377ba9bb5d003a637b, sendKeysToElement {value=[Ljava.lang.CharSequence;@35d114f4, id=f.0BF73B5448179F0F9F9D5C499EC503EF.d.E95798896D3AE8F193D9215FFFB2DF0B.e.125}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55792}, goog:processID: 27320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55792/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (0bf4bb23ccfc19377ba9bb5d003a637b)] -&gt; xpath: //input[@type=&apos;file&apos;]]
+Session ID: 0bf4bb23ccfc19377ba9bb5d003a637b
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:110)
+	at pages.PIMPage.uploadPhotograph(PIMPage.java:130)
+	at stepdefinitions.PIMSteps.user_uploads_and_saves_profile_picture(PIMSteps.java:81)
+	at ✽.User uploads and saves profile picture &quot;src/test/resources/test-image.jpg&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:27)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2013611916", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2013611916'><pre>org.openqa.selenium.InvalidArgumentException: invalid argument: File not found : C:\Users\SHILPA1921\eclipse-workspace\OrangeHRM-Automation4\src\test\resources\test-image.jpg
+  (Session info: chrome=148.0.7778.179)
 Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;22.0.2&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63156}, goog:processID: 12332, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63156/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: ed6faa112d2c42c328eadd4277092af8
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at utils.WaitUtils.waitForClickable(WaitUtils.java:48)
-	at base.BaseClass.click(BaseClass.java:20)
-	at pages.AdminPage.clickEditUser(AdminPage.java:83)
-	at stepdefinitions.AdminSteps.user_clicks_edit_for_username(AdminSteps.java:69)
-	at ✽.User clicks edit for username &quot;Shilpa123&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/03_admin.feature:26)
+Command: [0bf4bb23ccfc19377ba9bb5d003a637b, sendKeysToElement {value=[Ljava.lang.CharSequence;@35d114f4, id=f.0BF73B5448179F0F9F9D5C499EC503EF.d.E95798896D3AE8F193D9215FFFB2DF0B.e.125}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\SHILPA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55792}, goog:processID: 27320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55792/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (0bf4bb23ccfc19377ba9bb5d003a637b)] -&gt; xpath: //input[@type=&apos;file&apos;]]
+Session ID: 0bf4bb23ccfc19377ba9bb5d003a637b
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:110)
+	at pages.PIMPage.uploadPhotograph(PIMPage.java:130)
+	at stepdefinitions.PIMSteps.user_uploads_and_saves_profile_picture(PIMSteps.java:81)
+	at ✽.User uploads and saves profile picture &quot;src/test/resources/test-image.jpg&quot;(file:///C:/Users/SHILPA1921/eclipse-workspace/OrangeHRM-Automation4/src/test/resources/features/04_pim.feature:27)
 </pre></div></td>
-<td>70</td>
+<td>32</td>
 <td>runners.TestRunner@70325e14</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
@@ -673,14 +195,19 @@ Session ID: ed6faa112d2c42c328eadd4277092af8
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 22 - Update personal details", "My Info Module"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 15 - Delete an existing user", "Admin Module - User Management"</td>
 <td></td>
 <td>38</td>
 <td>runners.TestRunner@70325e14</td></tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 25 - Verify logout functionality", "Logout Module"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 7 - Verify forgot password link navigation", "Forgot Password Module"</td>
 <td></td>
-<td>20</td>
+<td>41</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 20 - Delete employee record", "PIM Module - Employee Management"</td>
+<td></td>
+<td>48</td>
 <td>runners.TestRunner@70325e14</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 21 - Verify My Info page access", "My Info Module"</td>
@@ -688,19 +215,94 @@ Session ID: ed6faa112d2c42c328eadd4277092af8
 <td>20</td>
 <td>runners.TestRunner@70325e14</td></tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 26 - Verify session termination after logout", "Logout Module"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 13 - Add a new user with valid details", "Admin Module - User Management"</td>
 <td></td>
-<td>31</td>
+<td>27</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 11 - Verify Admin page access after login", "Admin Module - User Management"</td>
+<td></td>
+<td>17</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 25 - Verify logout functionality", "Logout Module"</td>
+<td></td>
+<td>19</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 9 - Reset password with invalid username", "Forgot Password Module"</td>
+<td></td>
+<td>13</td>
 <td>runners.TestRunner@70325e14</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 24 - Save and verify updated information", "My Info Module"</td>
 <td></td>
-<td>45</td>
+<td>39</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 6 - Verify error message for invalid login", "Login Module"</td>
+<td></td>
+<td>10</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 12 - Search user by username", "Admin Module - User Management"</td>
+<td></td>
+<td>19</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 22 - Update personal details", "My Info Module"</td>
+<td></td>
+<td>40</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 5 - Verify all UI elements on Login page", "Login Module"</td>
+<td></td>
+<td>16</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 1 - Login with valid username and password", "Login Module"</td>
+<td></td>
+<td>22</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 17 - Search employee by ID", "PIM Module - Employee Management"</td>
+<td></td>
+<td>19</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 3 - Login with invalid password", "Login Module"</td>
+<td></td>
+<td>16</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 4 - Login with blank credentials", "Login Module"</td>
+<td></td>
+<td>53</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 2 - Login with invalid username", "Login Module"</td>
+<td></td>
+<td>93</td>
 <td>runners.TestRunner@70325e14</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 23 - Update contact details", "My Info Module"</td>
 <td></td>
-<td>42</td>
+<td>120</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 26 - Verify session termination after logout", "Logout Module"</td>
+<td></td>
+<td>154</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 14 - Edit existing user details", "Admin Module - User Management"</td>
+<td></td>
+<td>29</td>
+<td>runners.TestRunner@70325e14</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Scenario 16 - Add a new employee", "PIM Module - Employee Management"</td>
+<td></td>
+<td>44</td>
 <td>runners.TestRunner@70325e14</td></tr>
 </table><p>
 </body>
